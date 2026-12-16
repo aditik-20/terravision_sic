@@ -1,0 +1,9 @@
+EuroSAT RGB audit
+Total JPG files 27000
+Unique file hashes 27000
+Identical file groups spanning the test split and the remaining images 0
+Correct 2599 of 2700
+Mean top-class score 0.967517
+Expected calibration error (10 equal-width bins) 0.008608
+Model SHA256 73990fe43fe92a96e73f30085049e2fdb86d6e11873fc7255b6dda4ea39cf3c6
+Exact file comparison cannot detect spatial overlap or near duplicates.
