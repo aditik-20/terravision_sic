@@ -1,0 +1,10 @@
+@"
+streamlit==1.68.0
+onnxruntime
+numpy==2.3.5
+pandas==2.2.3
+pillow==13.0.0
+plotly==7.2.0
+rasterio==1.5.2
+pyproj==3.8.0
+"@ | Set-Content requirements_cpu.txt -Encoding ascii
